@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    background-color: gray;
+}
+
+img{
+    border-radius: 50%;
+}
+
+.start-img{
+    width: 300px;
+    height: auto;
+
+}
+button {
+    width: 300px;
+    padding: 10px 20px;
+    background-color: aqua;
+    color: beige;
+    font-size: large;
+    border: none; 
+    cursor: pointer;
+}
